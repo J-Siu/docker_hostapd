@@ -1,6 +1,6 @@
 FROM alpine:edge
 ARG PKG="hostapd"
-ARG VER="2.12-r1"
+ARG VER="2.12.1-r0"
 ARG USR="https://github.com/J-Siu"
 LABEL version=${VER}
 LABEL maintainers="[John Sing Dao Siu](${USR})"
