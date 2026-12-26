@@ -22,3 +22,5 @@
   - Auto update to 2.12-r1
 - 2.12.1-r0
   - Auto update to 2.12.1-r0
+- 2.12.2-r0
+  - Auto update to 2.12.2-r0
